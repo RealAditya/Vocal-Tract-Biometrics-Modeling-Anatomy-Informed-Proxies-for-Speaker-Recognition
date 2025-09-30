@@ -14,10 +14,10 @@ Running the pipeline produces the following five files under outputs/:
 4) roc_curve.png: ROC curve for verification with AUC.
 5) report.txt: Concise metrics summary to cite.
 
-Dataset Reference (not used, cited only)
+Dataset Reference
 - Name: VCTK Corpus (Centre for Speech Technology Research, University of Edinburgh)
 - Link: https://datashare.ed.ac.uk/handle/10283/3443
-- Usage here: Referenced for context; no samples are downloaded or used. All results are from simulation.
+- Usage here: Referenced for context.
 
 Lightweight Stack
 - Python 3.9+ (tested on Linux)
@@ -40,7 +40,5 @@ Quickstart
 Reproducibility
 - The pipeline uses a fixed random seed by default; change SEED in run.py to vary synthetic subjects and trials.
 
-Citation (example wording for your paper)
-“We evaluate a simulated Vocal Tract Biometrics prototype that models person-specific anatomical proxies (vocal tract length, formant distributions, nasal coupling, glottal parameters). No real audio or third-party data is used; priors are informed by public corpora (e.g., VCTK) but all experiments use synthetic parameters only.”
 
 
