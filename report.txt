@@ -1,0 +1,5 @@
+Vocal Tract Biometrics – Simulated Report
+Identification accuracy: 0.914
+Verification AUC: 0.943
+Notes: No audio used; parameters synthesized from simple priors.
+Dataset reference: VCTK Corpus (link in README).
